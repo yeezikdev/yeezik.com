@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YEEZIK</title>
+  <meta name="description" content="Yeezik — DJ & producer. Coming soon.">
+  <meta name="theme-color" content="#0a0a0a">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background: rgb(10, 10, 10);
+      color: #f2f2f2;
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-weight: 500;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      min-height: 100svh;
+      padding: 24px;
+      -webkit-font-smoothing: antialiased;
+    }
+    header, footer {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #8a8a8a;
+    }
+    main {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      text-align: center;
+    }
+    h1 {
+      font-weight: 700;
+      font-size: clamp(56px, 16vw, 200px);
+      letter-spacing: -0.04em;
+      line-height: 0.9;
+    }
+    p {
+      font-size: 12px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #8a8a8a;
+    }
+    .dot {
+      display: inline-block;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: #f2f2f2;
+      margin-right: 8px;
+      vertical-align: middle;
+      animation: blink 1.6s ease-in-out infinite;
+    }
+    @keyframes blink { 50% { opacity: 0.15; } }
+    @media (prefers-reduced-motion: reduce) { .dot { animation: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <span>"YEEZIK"</span>
+    <span>DJ / PRODUCER</span>
+  </header>
+  <main>
+    <h1>YEEZIK</h1>
+    <p><span class="dot"></span>Coming soon</p>
+  </main>
+  <footer>
+    <span>&copy; <span id="y">2026</span></span>
+    <span>"UNKNOWN"</span>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
