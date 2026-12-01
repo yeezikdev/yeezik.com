@@ -1,4 +1,4 @@
-# yeezikwebsitetest
+# yeezik.com
 
 Sito di prova per il nuovo yeezik.com, fatto con [Astro](https://astro.build). Le pagine escono come HTML statico leggero; React è già configurato per inserire componenti (per esempio da React Bits) solo dove servono.
 

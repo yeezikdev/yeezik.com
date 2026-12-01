@@ -1,6 +1,6 @@
 {
   // Cloudflare Workers: pubblica la cartella dist/ creata da "npm run build"
-  "name": "yeezikwebsitetest",
+  "name": "yeezik-com",
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": "./dist",
